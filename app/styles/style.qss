@@ -1,0 +1,593 @@
+/* ===== THEME PROFESSIONNEL SOMBRE ===== */
+
+/* Styles de base */
+QWidget {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 13px;
+    color: #E5E7EB;  /* Gris clair plus visible sur fond sombre */
+    background-color: transparent;
+}
+
+/* Fenêtres et conteneurs principaux */
+QMainWindow, QDialog, QWidget {
+    background-color: #121212;
+    color: #F3F4F6;
+}
+
+/* Réinitialisation et styles de base */
+QWidget {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 13px;
+    color: qproperty-text;
+    background-color: transparent;
+}
+
+/* Fenêtres et conteneurs principaux */
+QMainWindow, QDialog, QWidget {
+    background-color: qproperty-background;
+    color: qproperty-text;
+}
+
+/* Boutons */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #10B981, stop:1 #059669);
+    color: #FFFFFF;  /* Texte en blanc pour un bon contraste sur fond vert */
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    min-width: 100px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #34D399, stop:1 #10B981);
+}
+
+QPushButton:pressed {
+    background: #059669;
+    padding: 9px 16px 7px;
+}
+
+QPushButton:disabled {
+    background: #374151;
+    color: #9CA3AF;  /* Gris plus clair pour le texte désactivé */
+}
+
+/* Boutons d'action secondaires */
+QPushButton.flat {
+    background: transparent;
+    color: #10B981;  /* Couleur d'accent verte pour les boutons plats */
+    border: 1px solid #10B981;
+    box-shadow: none;
+}
+
+QPushButton.flat:hover {
+    background: rgba(16, 185, 129, 0.1);
+    color: #34D399;  /* Version plus claire du vert au survol */
+}
+
+/* Champs de saisie */
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QSpinBox, QDoubleSpinBox {
+    background-color: #1E1E1E;
+    border: 1px solid #4B5563;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #F3F4F6;  /* Texte clair pour les champs de saisie */
+    selection-background-color: #10B981;
+    selection-color: white;
+    min-height: 36px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #10B981;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+
+/* Tableaux */
+QTableWidget, QTableView, QTreeView, QListView {
+    background-color: #1E1E1E;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    gridline-color: #4B5563;
+    outline: 0;
+    alternate-background-color: #252525;
+    color: #E5E7EB;  /* Couleur de texte pour les tableaux */
+}
+
+QHeaderView::section {
+    background-color: #1F2937;
+    color: #F9FAFB;  /* Blanc cassé pour les en-têtes */
+    padding: 10px;
+    border: none;
+    border-right: 1px solid #4B5563;
+    font-weight: 600;
+    text-align: left;
+}
+
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QTableWidget::item, QTreeWidget::item, QListWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #374151;
+    color: #E5E7EB;  /* Couleur de texte pour les éléments */
+}
+
+QTableWidget::item:selected, QTreeWidget::item:selected, QListWidget::item:selected {
+    background-color: rgba(16, 185, 129, 0.2);
+    color: #F3F4F6;
+}
+
+/* Barres de défilement */
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #4B5563;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+    background: none;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* Onglets */
+QTabWidget::pane {
+    border: 1px solid qproperty-border;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    top: -1px;
+}
+
+QTabBar::tab {
+    background: transparent;
+    color: #9CA3AF;
+    padding: 10px 20px;
+    margin: 0;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-weight: 500;
+    min-width: 100px;
+    text-align: center;
+}
+
+QTabBar::tab:selected, QTabBar::tab:hover {
+    color: #34D399;
+    border-bottom: 2px solid #10B981;
+    background: rgba(16, 185, 129, 0.1);
+}
+
+QTabBar::tab:first {
+    border-top-left-radius: 4px;
+}
+
+QTabBar::tab:last {
+    border-top-right-radius: 4px;
+}
+
+/* Barre d'outils */
+QToolBar {
+    background: #1E1E1E;
+    border: none;
+    border-bottom: 1px solid #374151;
+    spacing: 5px;
+    padding: 5px;
+}
+
+QToolButton {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QToolButton:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid qproperty-border;
+}
+
+QToolButton:pressed {
+    background: rgba(16, 185, 129, 0.2);
+}
+
+/* Barre de statut */
+QStatusBar {
+    background: qproperty-surface;
+    color: qproperty-text-secondary;
+    border-top: 1px solid qproperty-border;
+    padding: 5px 10px;
+}
+
+/* Boîtes de dialogue */
+QDialog {
+    background: #121212;
+}
+
+QDialogButtonBox {
+    border-top: 1px solid qproperty-border;
+    padding: 15px;
+    background: qproperty-surface;
+}
+
+/* Cases à cocher et boutons radio */
+QCheckBox, QRadioButton {
+    spacing: 8px;
+}
+
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid qproperty-border;
+    border-radius: 4px;
+    background: qproperty-surface;
+}
+
+QCheckBox::indicator:checked {
+    background: qproperty-primary;
+    border-color: qproperty-primary;
+    image: url(:/icons/check_white.svg);
+}
+
+QRadioButton::indicator {
+    border-radius: 9px;
+}
+
+QRadioButton::indicator:checked {
+    background: qproperty-primary;
+    border: 5px solid qproperty-surface;
+    outline: 2px solid qproperty-primary;
+}
+
+/* Barres de progression */
+QProgressBar {
+    border: 1px solid qproperty-border;
+    border-radius: 4px;
+    background: qproperty-surface;
+    text-align: center;
+    height: 20px;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                              stop:0 qproperty-primary,
+                              stop:1 qproperty-primary-light);
+    border-radius: 2px;
+}
+
+/* Séparateurs */
+QFrame[frameShape="4"], QFrame[frameShape="5"] {
+    color: qproperty-border;
+}
+
+/* Groupes */
+QGroupBox {
+    border: 1px solid qproperty-border;
+    border-radius: 6px;
+    margin-top: 20px;
+    padding-top: 30px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 8px;
+    color: qproperty-text;
+    font-weight: 600;
+}
+
+/* Barre de menu */
+QMenuBar {
+    background: #1E1E1E;
+    border-bottom: 1px solid #374151;
+    padding: 2px;
+}
+
+QMenuBar::item {
+    padding: 5px 10px;
+    background: transparent;
+    border-radius: 4px;
+}
+
+QMenuBar::item:selected {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+QMenu {
+    background: #1E1E1E;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QMenu::item {
+    padding: 8px 25px 8px 10px;
+    border-radius: 4px;
+}
+
+QMenu::item:selected {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34D399;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: qproperty-border;
+    margin: 5px 0;
+}
+
+/* Barre d'outils contextuelle */
+QToolTip {
+    background: #111827;
+    color: #F9FAFB;
+    border: 1px solid qproperty-border;
+    border-radius: 4px;
+    padding: 5px 10px;
+    opacity: 240;
+}
+
+/* Style pour les messages d'erreur */
+QMessageBox {
+    background: qproperty-background;
+}
+
+QMessageBox QLabel {
+    color: qproperty-text;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+}
+
+/* Style pour les onglets verticaux */
+QTabWidget::tab-bar:left, QTabWidget::tab-bar:right {
+    alignment: center;
+}
+
+QTabBar::tab:left, QTabBar::tab:right {
+    padding: 15px 5px;
+    border-right: 2px solid transparent;
+    border-bottom: none;
+}
+
+QTabBar::tab:left:selected, QTabBar::tab:right:selected {
+    border-right: 2px solid qproperty-primary;
+    border-bottom: none;
+}
+
+/* Style pour les champs de recherche */
+QLineEdit[search=true] {
+    padding-left: 30px;
+    background-image: url(:/icons/search.svg);
+    background-position: 8px center;
+    background-repeat: no-repeat;
+    background-origin: content;
+}
+
+/* Style pour les boutons avec icônes */
+QPushButton[icon-only=true] {
+    min-width: 32px;
+    min-height: 32px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+/* Style pour les boutons dans les tableaux */
+QPushButton.table-action {
+    min-width: 0;
+    padding: 5px 8px;
+    margin: 0 2px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* Style pour les états désactivés */
+QLineEdit:disabled, QTextEdit:disabled, QComboBox:disabled, QSpinBox:disabled {
+    background: #1F2937;
+    color: #6B7280;
+    border-color: #374151;
+}
+
+/* Style pour les champs obligatoires */
+.required {
+    border-left: 2px solid #EF4444;
+    padding-left: 3px;
+}
+
+/* Style pour les messages de validation */
+.validation-error {
+    color: #EF4444;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.validation-success {
+    color: #10B981;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Style pour les cartes */
+.card {
+    background: qproperty-surface;
+    border: 1px solid qproperty-border;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 5px;
+}
+
+/* Style pour les séparateurs */
+.separator {
+    background: qproperty-border;
+    height: 1px;
+    margin: 10px 0;
+}
+
+/* Style pour les badges */
+.badge {
+    background: qproperty-primary;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Style pour les états de survol des éléments de liste */
+QListWidget::item:hover, QTreeWidget::item:hover, QTableWidget::item:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Style pour les titres de section */
+.section-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: qproperty-text;
+    margin: 15px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid qproperty-border;
+}
+
+/* Style pour les sous-titres */
+.subtitle {
+    font-size: 14px;
+    color: qproperty-text-secondary;
+    margin: 10px 0 5px 0;
+}
+
+/* Style pour les étiquettes de formulaire */
+.form-label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: qproperty-text;
+}
+
+/* Style pour les champs de formulaire en ligne */
+.form-row {
+    margin-bottom: 15px;
+}
+
+/* Style pour les groupes de boutons */
+.button-group {
+    margin: 15px 0;
+    padding: 10px 0;
+    border-top: 1px solid qproperty-border;
+    border-bottom: 1px solid qproperty-border;
+}
+
+/* Style pour les icônes dans les boutons */
+QPushButton QIcon {
+    margin-right: 5px;
+}
+
+/* Style pour les onglets empilés */
+QStackedWidget {
+    background: transparent;
+    border: none;
+}
+
+/* Style pour les barres d'outils avec fond sombre */
+.toolbar-dark {
+    background: #1F2937;
+    border-bottom: 1px solid #111827;
+}
+
+/* Style pour les boutons de la barre d'outils */
+.toolbar-button {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin: 0 2px;
+}
+
+.toolbar-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: qproperty-border;
+}
+
+.toolbar-button:pressed {
+    background: rgba(16, 185, 129, 0.2);
+}
+
+/* Style pour les boutons d'action rapide */
+.quick-action {
+    min-width: 36px;
+    min-height: 36px;
+    border-radius: 18px;
+    padding: 0;
+    margin: 0 5px;
+    background: qproperty-primary;
+    color: white;
+    font-size: 16px;
+}
+
+.quick-action:hover {
+    background: qproperty-primary-light;
+}
+
+.quick-action:pressed {
+    background: qproperty-primary-dark;
+}
+
+/* Style pour les indicateurs de chargement */
+.loading-indicator {
+    qproperty-movie: url(:/animations/loading.gif);
+    background: transparent;
+}
+
+/* Style pour les messages d'information */
+.info-message {
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid #3B82F6;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 5px 0;
+    color: #93C5FD;
+}
+
+/* Style pour les messages d'avertissement */
+.warning-message {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid #F59E0B;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 5px 0;
+    color: #FCD34D;
+}
+
+/* Style pour les messages d'erreur */
+.error-message {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid #EF4444;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 5px 0;
+    color: #FCA5A5;
+}
+
+/* Style pour les messages de succès */
+.success-message {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid #10B981;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 5px 0;
+    color: #6EE7B7;
+}
